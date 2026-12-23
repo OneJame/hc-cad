@@ -1,133 +1,112 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Web Dev!</title>
+  <title>CAD!</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
   <link rel="stylesheet" href="https://unpkg.com/@hackclub/theme@2/dist/hackclub.css" />
   <script type="module" src="https://unpkg.com/@hackclub/theme@2/dist/hackclub.js"></script>
   <link rel="stylesheet" href="styles.css" />
 </head>
+
 <body>
   <div id="topper">
     <!--Li'l hackclub flag logo (can ignore)-->
-    <a href="https://hackclub.com/"><img style="position: absolute; top: 0; left: 10px; border: 0; width: 128px; z-index: 999;" src="https://assets.hackclub.com/flag-orpheus-top.svg" alt="Hack Club"/></a>
+    <a href="https://hackclub.com/"><img
+        style="position: absolute; top: 0; left: 10px; border: 0; width: 128px; z-index: 999;"
+        src="https://assets.hackclub.com/flag-orpheus-top.svg" alt="Hack Club" /></a>
 
     <!--Text inside the red header thingy-->
-    <h1 class="ultratitle"><b>Learn Web Development!</b></h1>
-    <p class="subtitle">Learn to build websites, ship cool projects, and get cool prizes!</p>
+    <h1 class="ultratitle"><b>Learn CAD!</b></h1>
+    <p class="subtitle">Learn to model and design, ship cool projects, and get cool prizes!</p>
   </div>
 
   <!--cards for programs-->
   <div id="cards">
     <h2>Programs!</h2>
 
-    <hc-callout heading="Note">Most of these are made for clubs. <a href="https://hackclub.com/clubs">Find or start a club here!</a></hc-callout>
+    <hc-callout heading="Note">Most of these are made for clubs. <a href="https://hackclub.com/clubs">Find or start a
+        club here!</a></hc-callout>
     <div id="programs" class="card-grid">
-      
-      <!--boba-->
-      <hc-card variant="outline" interactive data-program="boba" onclick="redirect('https://boba.hackclub.com/')">
+
+      <!--bake build-->
+      <hc-card variant="outline" interactive data-program="bake-build"
+        onclick="redirect('https://bakebuild.hackclub.com/')">
         <div slot="media" class="card-logo">
-          <img src="imgs/boba.svg" alt="Boba illustration">
+          <img src="imgs/bakebuild.png" alt="Bakebuild illustration">
         </div>
-        <h3 class="card-title">Boba Drops</h3>
-        <p class="card-text">Build a website using HTML and CSS, get free boba! Good starting point for beginners!</p>
-        <p class="card-meta">Estimated time: 30-60 Minutes.<br> Clubs and America only.</p>
+        <h3 class="card-title">Bakebuild</h3>
+        <p class="card-text">Make a custom cookie cutter and get it shipped to you! Start here!</p>
+        <p class="card-meta">Estimated time: 30-60 Minutes.<br></p>
       </hc-card>
 
-            <!--swirl-->
-      <hc-card variant="outline" onclick="redirect('https://swirl.hackclub.com/')">
+      <!--Construct-->
+      <hc-card variant="outline" onclick="redirect('https://construct.hackclub.com/dashboard/clubs')">
         <div slot="media" class="card-logo">
-          <img src="imgs/swirl.svg" alt="Swirl illustration">
+          <img src="imgs/construct.png" alt="Construct illustration">
         </div>
-        <h3 class="card-title">Swirl</h3>
-        <p class="card-text">Build an even cooler website with HTML and CSS, add a unique feature like a favicon, and get free ice cream!</p>
-        <p class="card-meta">Estimated time: 1-2 Hours.<br> Clubs only.</p>
-      </hc-card>
-
-                  <!--flavorless-->
-      <hc-card variant="outline" onclick="redirect('https://flavorless.hackclub.com/')">
-        <div slot="media" class="card-logo">
-          <img src="imgs/flavorless.png" alt="Flavorless illustration">
-        </div>
-        <h3 class="card-title">Flavorless</h3>
-        <p class="card-text">Build a website using only HTML and JavaScript. No CSS allowed.</p>
-        <p class="card-meta">Estimated time: 1 Hour.<br> Clubs only.</p>
-      </hc-card>
-
-            <!--vibes-->
-      <hc-card variant="outline" interactive onclick="redirect('https://vibes.hackclub.com/')">
-        <div slot="media" class="card-logo">
-          <img src="imgs/vibes.png" alt="Vibes logo">
-        </div>
-        <h3 class="card-title">Vibes</h3>
-        <p class="card-text">Build a website with the help of AI and earn prizes!</p>
-        <p class="card-meta">Estimated time: 1 Hour.<br> Clubs only.</p>
+        <h3 class="card-title">Construct</h3>
+        <p class="card-text">Ship 50 hours of CAD as a club and earn a 3D printer!</p>
+        <p class="card-meta">Time: 50 Hours.<br> Clubs only.</p>
       </hc-card>
     </div>
 
     <h2>Events!</h2>
     <div id="events" class="card-grid">
-      <!--cocoa-->
-      <hc-card variant="outline" onclick="redirect('https://cocoa.hackclub.com/')">
-        <div slot="media" class="card-logo">
-          <img src="imgs/cocoa.webp" alt="Cocoa illustration">
-        </div>
-        <h3 class="card-title">Cocoa</h3>
-        <p class="card-text">Build your first personal website and make lifelong friends!</p>
-        <p class="card-meta">January 16-17<br> US and Canada</p>
-      </hc-card>
+      <p>Nothing on right now :(</p>
 
     </div>
 
     <h2>Guides!</h2>
     <div id="guides" class="card-grid">
 
-            <!--Personal site-->
-      <hc-card variant="outline" onclick="redirect('https://workshops.hackclub.com/personal_website/')">
+      <!--Club Village-->
+      <hc-card variant="outline" onclick="redirect('https://jams.hackclub.com/jam/3d-club-village')">
         <div slot="media" class="card-logo">
-          <img src="imgs/personal_site.png" alt="Orpheus' personal site">
+          <img src="imgs/personal_site.png" alt="3D house models">
         </div>
-        <h3 class="card-title">Make a personal site</h3>
-        <p class="card-text">Make your first website from scratch</p>
+        <h3 class="card-title">Model a village</h3>
+        <p class="card-text">Make your own village, alone or in a club.</p>
         <p class="card-meta">Estimated time: 1 Hour.<br></p>
       </hc-card>
 
-      <!--webOS-->
-      <hc-card variant="outline" onclick="redirect('https://jams.hackclub.com/batch/webOS')">
+      <!--Tinker CAD-->
+      <hc-card variant="outline" onclick="redirect('https://jams.hackclub.com/batch/3d-armory')">
         <div slot="media" class="card-logo">
-          <img src="imgs/webOS.webp" alt="WebOS illustration">
+          <img src="imgs/tinker.webp" alt="3D model in TinkerCAD">
         </div>
-        <h3 class="card-title">WebOS</h3>
-        <p class="card-text">Build your very own web operating system!</p>
-        <p class="card-meta">Estimated time: 3-5 Hours.<br></p>
+        <h3 class="card-title">Craft a weapon in TinkerCAD</h3>
+        <p class="card-text">Create an awesome sword in TInkerCAD and learn all about design!</p>
+        <p class="card-meta">Estimated time: 1 Hour.<br></p>
       </hc-card>
 
-      <!--3d site-->
-      <hc-card variant="outline" onclick="redirect('https://jams.hackclub.com/jam/3d-website')">
+      <!--Squeak-->
+      <hc-card variant="outline" onclick="redirect('https://blueprint.hackclub.com/starter-projects/squeak')">
         <div slot="media" class="card-logo">
-          <img src="imgs/3dweb.png" alt="#d website illustration">
+          <img src="imgs/squeak.png" alt="3D model of a mouse">
         </div>
-        <h3 class="card-title">3D website</h3>
-        <p class="card-text">Create a 3D website</p>
-        <p class="card-meta">Estimated time: 1-2 Hours.<br></p>
+        <h3 class="card-title">Squeak</h3>
+        <p class="card-text">Craft a custom mouse enclosure.</p>
+        <p class="card-meta">Estimated time: 1 Hour.<br></p>
       </hc-card>
 
-      <!--AR site-->
-      <hc-card variant="outline" onclick="redirect('https://jams.hackclub.com/jam/web-ar')">
+      <!--Keycaps-->
+      <hc-card variant="outline" onclick="redirect('https://highway.hackclub.com/guides/custom-keycaps')">
         <div slot="media" class="card-logo">
-          <img src="imgs/AR.webp" alt="AR site demonstration">
+          <img src="imgs/keycaps.webp" alt="Custom keycaps">
         </div>
-        <h3 class="card-title">AR website</h3>
-        <p class="card-text">Craft a website that uses AR!</p>
-        <p class="card-meta">Estimated time: 30-60 Minutes.<br></p>
+        <h3 class="card-title">Custom keycaps</h3>
+        <p class="card-text">Learn how to build your own keycaps!</p>
+        <p class="card-meta">Estimated time: 2 Hours.<br></p>
       </hc-card>
 
     </div>
   </div>
-  <p style="text-align: center;">Made with love (and a bit of boba) by <a href="https://hackclub.enterprise.slack.com/team/U09K59BPM2M">@Jame</a> for Hack Club!</p>
+  <p style="text-align: center;">Made with love (and a bit of boba) by <a
+      href="https://hackclub.enterprise.slack.com/team/U09K59BPM2M">@Jame</a> for Hack Club!</p>
   <hc-footer>
     <hc-footer-column heading="Hack Club">
       <a href="https://hackclub.com/philosophy">Philosophy</a>
@@ -139,37 +118,37 @@
       <a href="https://hackathons.hackclub.com/">Hackathons</a>
       <a href="https://hackclub.com/fiscal-sponsorship">HCB</a>
     </hc-footer-column>
-    </hc-footer>
+  </hc-footer>
 
   <script>
-  function redirect(site) {
-    window.location.href = site;
-  }
+    function redirect(site) {
+      window.location.href = site;
+    }
 
-  const usZones = [
-    "America/New_York", "America/Chicago", "America/Denver",
-    "America/Los_Angeles", "America/Phoenix", "America/Anchorage",
-    "America/Detroit", "America/Boise", "America/Adak",
-    "America/Juneau", "America/Nome", "America/Sitka", "America/Yakutat",
-    "America/Menominee", "America/North_Dakota/Center",
-    "America/North_Dakota/New_Salem", "America/North_Dakota/Beulah",
-    "America/Indiana/Indianapolis", "America/Indiana/Knox",
-    "America/Indiana/Marengo", "America/Indiana/Petersburg",
-    "America/Indiana/Tell_City", "America/Indiana/Vevay",
-    "America/Indiana/Vincennes", "America/Indiana/Winamac",
-    "America/Kentucky/Louisville", "America/Kentucky/Monticello",
-    "Pacific/Honolulu"
-  ];
+    const usZones = [
+      "America/New_York", "America/Chicago", "America/Denver",
+      "America/Los_Angeles", "America/Phoenix", "America/Anchorage",
+      "America/Detroit", "America/Boise", "America/Adak",
+      "America/Juneau", "America/Nome", "America/Sitka", "America/Yakutat",
+      "America/Menominee", "America/North_Dakota/Center",
+      "America/North_Dakota/New_Salem", "America/North_Dakota/Beulah",
+      "America/Indiana/Indianapolis", "America/Indiana/Knox",
+      "America/Indiana/Marengo", "America/Indiana/Petersburg",
+      "America/Indiana/Tell_City", "America/Indiana/Vevay",
+      "America/Indiana/Vincennes", "America/Indiana/Winamac",
+      "America/Kentucky/Louisville", "America/Kentucky/Monticello",
+      "Pacific/Honolulu"
+    ];
 
-  let tz = "";
-  try {
+    let tz = "";
+    try {
       tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""
-  } catch (e) {}
+    } catch (e) { }
 
-  if (usZones.includes(tz)) {
-    document.querySelector('hc-card[data-program="boba"]')?.classList.add("glow")
-  }
-</script>
+    if (usZones.includes(tz)) {
+      document.querySelector('hc-card[data-program="boba"]')?.classList.add("glow")
+    }
+  </script>
 
 
 </body>
